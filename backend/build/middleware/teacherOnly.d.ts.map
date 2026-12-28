@@ -1,0 +1,1 @@
+{"version":3,"file":"teacherOnly.d.ts","sourceRoot":"","sources":["../../src/middleware/teacherOnly.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,OAAO,EAAE,QAAQ,EAAE,YAAY,EAAE,MAAM,SAAS,CAAC;AAE/D,eAAO,MAAM,qBAAqB,QAC3B,OAAO,OACP,QAAQ,QACP,YAAY,KACjB,IAwBF,CAAC;eAEa,qBAAqB"}
