@@ -83,7 +83,7 @@ app.use((req: Request, res: Response) => {
 // 8. Global error-handling middleware
 app.use(errorHandler);
 
-// 9. Start server
+// 9. Start server with port listening
 app.listen(port, () => {
   console.log(`Server is running at http://localhost:${port}`);
 });
