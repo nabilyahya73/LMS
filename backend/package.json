@@ -7,7 +7,7 @@
     "start": "node build/index.js",
     "build": "tsc",
     "dev": "tsx watch src/index.ts",
-    "test": "echo \"No backend tests yet\" && exit 0"
+    "test": "echo \"No backend tests yettt\" && exit 0"
   },
   "keywords": [],
   "author": "",
